@@ -1,5 +1,5 @@
 # ¿Qué es?
-Sencillo, este código utiliza de manera combinada las APIs de ChatGPT-3.5 y ElevenLabs para generar un prompt de ChatGPT cuyas respuestas serán narradas por una síntesis de voz generada a tiempo real.
+Sencillo, este código utiliza de manera combinada las APIs de ChatGPT-3.5 y ElevenLabs para generar un prompt de ChatGPT cuyas respuestas serán narradas por una síntesis de voz generada a tiempo real, no soy ni mucho menos programador de python, este es mi primer encontronazo con este lenguaje asi que esta guía es _absolute beginer_, se explicará paso a paso y de forma poco técnica cómo hacer funcionar este script.
 
 
 # Requisitos
